@@ -1,4 +1,4 @@
-﻿# Problem Solving
+# Problem Solving
 
 A personal collection of my solutions to competitive programming and coding interview problems.
 
