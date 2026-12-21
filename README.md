@@ -41,6 +41,7 @@ g++ -std=c++17 -O2 -Wall "path/to/file.cpp" -o solution
 
 - File names usually include the problem number and title for easy lookup.
 - Solutions reflect my own learning process and may evolve over time.
+- Contributions and suggestions for cleaner or faster approaches are welcome.
 
 ---
 *Happy coding & keep solving!* 🚀
